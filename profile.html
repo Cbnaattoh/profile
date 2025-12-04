@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .home-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+    }
+    
+    .home-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(59, 130, 246, 0.4);
+    }
+    
+    .home-btn:active {
+      transform: translateY(0);
+    }
+    
+    .education {
+      margin-top: 40px;
+    }
+    
+    .education h2 {
+      margin-bottom: 24px;
+    }
+    
+    .education-item {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+      transition: all 0.3s ease;
+    }
+    
+    .education-item:hover {
+      border-color: var(--accent);
+      background: rgba(59, 130, 246, 0.05);
+    }
+    
+    .education-level {
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    
+    .education-school {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 8px 0;
+      color: #e6eef6;
+    }
+    
+    .education-school a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    
+    .education-school a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <a href="index.html" class="home-btn">← Back to Home</a>
+      <h1>Welcome to My Personal Page</h1>
+      <p>Hello — glad you visited. Below are links, pictures, songs and videos I like.</p>
+      <nav class="links">
+        <a href="https://github.com/mrcyrus09" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/mrcyrus09" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://snapchat.com/t/buw38me4" target="_blank" rel="noopener">Snapchat</a>
+        <a href="https://www.instagram.com/_khid_cyrus?igsh=MXJ2cW10emFpMmozeA%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://api.whatsapp.com/send/?phone=%2B233536613123&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">Whatsapp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="photos">
+      <h2>Welcome Photos</h2>
+      <div class="slideshow" aria-roledescription="carousel">
+        <div class="slideshow-container">
+          <div class="slide active">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img1.jpg" alt="Photo 1" loading="lazy">
+          </div>
+          <div class="slide">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img2.jpg" alt="Photo 2" loading="lazy">
+          </div>
+          <div class="slide">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img3.jpg" alt="Photo 3" loading="lazy">
+          </div>
+          <div class="slide">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img4.jpg" alt="Photo 4" loading="lazy">
+          </div>
+          <div class="slide">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img5.jpg" alt="Photo 5" loading="lazy">
+          </div>
+          <div class="slide">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/images/img6.jpg" alt="Photo 6" loading="lazy">
+          </div>
+          <button class="slideshow-btn prev" aria-label="Previous slide">‹</button>
+          <button class="slideshow-btn next" aria-label="Next slide">›</button>
+        </div>
+        <div class="slideshow-dots" aria-hidden="false"></div>
+      </div>
+    </section>
+
+    <section class="bio">
+      <h2>About Benjamin Cyrus</h2>
+      <p>Benjamin Cyrus is a Level 300 Information Technology student at Ghana Communication Technology University. Passionate about technology and innovation, he is building strong skills in IT systems, software development, and emerging digital solutions. Benjamin is dedicated to leveraging technology to solve real-world problems and looks forward to contributing meaningfully to the tech ecosystem in Ghana and beyond.</p>
+    </section>
+
+    <section class="education">
+      <h2>Education</h2>
+      <div class="education-item">
+        <div class="education-level">Nursery</div>
+        <div class="education-school">
+          <a href="https://www.google.com/maps/?cid=17093575355733800991" target="_blank" rel="noopener">Model Nursery School</a>
+        </div>
+      </div>
+      <div class="education-item">
+        <div class="education-level">Basic Education</div>
+        <div class="education-school">
+          <a href="https://www.google.com/maps/place/De+Youngsters+International+School+Nima/@5.574995,-0.2069779,17z/data=!3m1!4b1!4m6!3m5!1s0xfdf9bdbf430aae3:0x29b61b42394c4ad5!8m2!3d5.574995!4d-0.204403!16s%2Fg%2F11k6y9r51l?entry=ttu&g_ep=EgoyMDI1MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">De Youngsters International School</a>
+        </div>
+      </div>
+      <div class="education-item">
+        <div class="education-level">Senior High School</div>
+        <div class="education-school">
+          <a href="https://www.google.com/maps/place/Bishop+Herman+College/@7.0054578,0.2800012,17z/data=!3m1!4b1!4m6!3m5!1s0x102774bfef965429:0x7a06428cbf52e26e!8m2!3d7.0054578!4d0.2825761!16s%2Fm%2F011sn71c?entry=ttu&g_ep=EgoyMDI1MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Bishop Herman College</a>
+        </div>
+      </div>
+      <div class="education-item">
+        <div class="education-level">Tertiary Education</div>
+        <div class="education-school">
+          <a href="https://www.google.com/maps/search/ghana+communication+technology+university/@5.597835,-0.2350126,16z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ghana Communication Technology University</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="audio">
+      <h2>My Favorite Songs</h2>
+      <p>If you want to listen, click a song — you can paste the final link into each item.</p>
+      <div id="songs-container">
+        <div class="song-controls">
+          <button class="edit-links-btn" type="button">Edit Links</button>
+          <button class="reset-links-btn" type="button">Reset Links</button>
+        </div>
+        <ul class="songs-list">
+          <li data-index="0"><a href="https://music.youtube.com/watch?v=FrsOnNxIrg8" target="_blank" rel="noopener">1. God's Plan — Drake</a></li>
+          <li data-index="1"><a href="https://music.youtube.com/watch?v=uxpDa-c-4Mc" target="_blank" rel="noopener">2. Hotline Bling — Drake</a></li>
+          <li data-index="2"><a href="https://music.youtube.com/watch?v=SD1tkI5-3dI" target="_blank" rel="noopener">3. In My Feelings — Drake</a></li>
+          <li data-index="3"><a href="https://music.youtube.com/watch?v=mym4sKoAnKs" target="_blank" rel="noopener">4. One Dance — Drake</a></li>
+          <li data-index="4"><a href="https://music.youtube.com/watch?v=SLFN-XfeYXw" target="_blank" rel="noopener">5. Started From The Bottom — Drake</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="videos">
+      <h2>My Favorite Videos</h2>
+      
+      <ul class="video-links">
+        <li><a href="https://www.youtube.com/watch?v=Y9uHYYftdV0" target="_blank" rel="noopener">NBA Top Plays</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-9lP95Qo-I0" target="_blank" rel="noopener">LeBron James Highlights</a></li>
+        <li><a href="https://www.youtube.com/watch?v=flm-cZ7r6eE&t=48s" target="_blank" rel="noopener">Steph Curry 3-Pointers</a></li>
+        <li><a href="https://www.youtube.com/watch?v=ORfjgE6n2Pc" target="_blank" rel="noopener">NBA Dunks Compilation</a></li>
+        <li><a href="https://www.youtube.com/watch?v=JjAvZHgTX0c" target="_blank" rel="noopener">Kyrie Irving Handles</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    
+  </footer>
+
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,58 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --accent:#3b82f6; --muted:#9aa6bf; --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#071027);color:#e6eef6}
+.hero{padding:48px 20px;text-align:center;background:linear-gradient(90deg,rgba(59,130,246,0.08),transparent)}
+.hero h1{font-size:2rem;margin:0 0 8px}
+.links{margin-top:12px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--glass);color:var(--accent);border:1px solid rgba(59,130,246,0.12)}
+.container{max-width:980px;margin:28px auto;padding:0 18px}
+.photos .photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.photo-grid img{width:100%;height:160px;object-fit:cover;border-radius:10px;border:2px solid rgba(255,255,255,0.04)}
+.audio ol{padding-left:20px}
+.audio audio{width:100%;max-width:520px}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.video-wrap iframe{width:100%;height:180px;border-radius:8px;border:0}
+.caption{color:var(--muted);font-size:0.9rem}
+footer{padding:18px;text-align:center;color:var(--muted)}
+@media(min-width:900px){.video-wrap iframe{height:240px}}
+
+/* Songs are now plain clickable links in a list (.songs-list) */
+.songs-list{list-style:none;padding:0;margin:12px 0;display:grid;gap:10px}
+.songs-list li{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.04);padding:12px 14px;border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.songs-list li a{display:block;color:var(--accent);font-weight:700;text-decoration:none}
+.songs-list li a .meta{display:block;font-weight:500;color:var(--muted);font-size:0.9rem}
+.songs-list li::before{content: "♪";margin-right:8px;font-size:1.1rem;opacity:0.9}
+.songs-list li:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(11,18,32,0.6)}
+
+/* Video links styled as cards in a responsive grid */
+.video-links{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.video-links li{background:var(--card);border:1px solid rgba(255,255,255,0.04);padding:14px;border-radius:10px}
+.video-links li a{display:block;color:#fff;font-weight:700;text-decoration:none}
+.video-links li a:hover{text-decoration:underline;color:var(--accent)}
+.video-links li::before{content: "▶";margin-right:8px;color:var(--accent);opacity:0.95}
+
+/* Song editor controls */
+.song-controls{display:flex;gap:8px;margin-bottom:8px}
+.edit-links-btn,.reset-links-btn{background:var(--glass);border:1px solid rgba(255,255,255,0.04);padding:8px 10px;border-radius:8px;color:var(--accent);cursor:pointer;font-weight:600}
+.reset-links-btn{background:transparent;color:var(--muted)}
+.song-input{display:block;width:100%;margin-top:8px;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#08101a;color:var(--muted)}
+
+/* Slideshow styles */
+.slideshow{max-width:980px;margin:20px auto 36px}
+.slideshow-container{position:relative;overflow:hidden;border-radius:12px}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 500ms ease;display:flex;align-items:center;justify-content:center}
+.slide.active{opacity:1;position:relative}
+.slide img{width:100%;height:520px;object-fit:cover;display:block}
+.slideshow-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(11,18,32,0.6);border:0;color:#fff;padding:12px 14px;border-radius:8px;cursor:pointer;font-size:22px;backdrop-filter:blur(6px)}
+.slideshow-btn.prev{left:14px}
+.slideshow-btn.next{right:14px}
+.slideshow-dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.slideshow-dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,0.18);cursor:pointer}
+.slideshow-dots button.active{background:var(--accent);box-shadow:0 3px 10px rgba(59,130,246,0.25)}
+
+@media(min-width:900px){
+  .slide img{height:720px}
+}
+
